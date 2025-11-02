@@ -1,0 +1,110 @@
+  body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fff;
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+      border-bottom: 1px solid #ccc;
+    }
+    h1{
+      font-family: playfair display, serif;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      font-weight: bold;
+    }
+
+    header span {
+      color: #007bff;
+    }
+
+    nav {
+      text-align: center;
+      padding: 10px 0;
+      border-bottom: 1px solid #ccc;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #000;
+      margin: 0 25px;
+      font-size: 1.1em;
+    }
+ .seccion-galeria {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+  }
+  .contenedor-galeria {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .contenedor-galeria h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+  }
+  .contenedor-galeria p {
+    color: #666;
+    margin-bottom: 40px;
+  }
+  .grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+  }
+  .item-galeria {
+    overflow: hidden;
+    border-radius: 8px;
+  }
+  .item-galeria img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform .3s ease;
+  }
+  .item-galeria img:hover {
+    transform: scale(1.05);
+  }
+  footer {
+      background-color: #f9f9f9;
+      border-top: 1px solid #ccc;
+      padding: 40px 0;
+      text-align: center;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+
+    footer div {
+      max-width: 250px;
+      margin: 10px;
+    }
+
+    footer h4 {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      color: #000;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    footer p {
+      font-size: 0.9em;
+      color: #666;
+    }
+    .copy{
+      text-align: center;
+    }
+  @media (max-width: 768px) {
+    .grid-galeria {
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    }
+  }

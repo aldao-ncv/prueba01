@@ -1,0 +1,130 @@
+ body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fff;
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      font-weight: bold;
+    }
+    h1{
+      font-family: playfair display, serif;
+    }
+
+    header span {
+      color: #007bff;
+    }
+
+    nav {
+      text-align: center;
+      padding: 10px 0;
+      border-bottom: 1px solid #ccc;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #000;
+      margin: 0 25px;
+      font-size: 1.1em;
+    }
+.seccion-tienda {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+  }
+  .seccion-tienda .contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .seccion-tienda h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    color: #333;
+  }
+  .grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+  }
+  .producto {
+    background-color: #037bc0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .producto img {
+    width: 100%;
+    object-fit: cover;
+    height: 160px;
+  }
+  .producto h3 {
+    margin: 15px;
+    font-size: 1.2rem;
+    color: #fff;
+  }
+  .producto p {
+    margin: 0 15px 15px;
+    font-size: 0.95rem;
+    color: #fff;
+    flex-grow: 1;
+  }
+  .precio {
+    font-weight: bold;
+    margin: 0 15px 15px;
+    color: #fff;
+  }
+  .producto button {
+    background-color: #8cbc00;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    margin: 0 15px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .producto button:hover {
+    background-color: #0056b3;
+  }
+
+  footer {
+      background-color: #f9f9f9;
+      border-top: 1px solid #ccc;
+      padding: 40px 0;
+      text-align: center;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+  footer div {
+      max-width: 250px;
+      margin: 10px;
+    }
+
+    footer h4 {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      color: #000;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    footer p {
+      font-size: 0.9em;
+      color: #666;
+    }
+    .copy{
+      text-align: center;
+    }

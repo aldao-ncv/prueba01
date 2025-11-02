@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: #333;
+    }
+     header {
+      text-align: center;
+      padding: 20px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      font-weight: bold;
+    }
+    h1{
+      font-family: playfair display, serif;
+    }
+
+    header span {
+      color: #007bff;
+    }
+
+    nav {
+      text-align: center;
+      padding: 10px 0;
+      border-bottom: 1px solid #ccc;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #000;
+      margin: 0 25px;
+      font-size: 1.1em;
+    }
+    .hero {
+    padding: 60px 20px;
+    text-align: center;
+    }
+    .categorias {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 40px 0;
+    }
+    .categoria {
+    width: 200px;
+    text-align: center;
+    }
+    .categoria img {
+    width: 100%;
+    border-radius: 8px;
+    }
+    .seccion-nosotros {
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    }
+    .productos {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+    }
+    .grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    }
+    .producto {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    }
+    .producto img {
+    width: 100%;
+    object-fit: cover;
+    }
+    .producto .info {
+    padding: 15px;
+    flex-grow: 1;
+    }
+    .producto h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    color: #333;
+    }
+    .producto p {
+    flex-grow: 1;
+    font-size: 0.9rem;
+    color: #666;
+    }
+    .producto .precio {
+    font-weight: bold;
+    margin: 10px 0;
+    color: #000;
+    }
+    .producto button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+    }
+    .producto button:hover {
+    background-color: #0056b3;
+    }
+    footer {
+      background-color: #f9f9f9;
+      border-top: 1px solid #ccc;
+      padding: 40px 0;
+      text-align: center;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+
+    footer div {
+      max-width: 250px;
+      margin: 10px;
+    }
+
+    footer h4 {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      color: #000;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    footer p {
+      font-size: 0.9em;
+      color: #666;
+    }
+    .copy{
+      text-align: center;
+    }

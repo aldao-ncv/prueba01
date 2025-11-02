@@ -1,0 +1,149 @@
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fff;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    h1{
+      font-family: playfair display, serif;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      font-weight: bold;
+    }
+
+    header span {
+      color: #007bff;
+    }
+
+    nav {
+      text-align: center;
+      padding: 10px 0;
+      border-bottom: 1px solid #ccc;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #000;
+      margin: 0 25px;
+      font-size: 1.1em;
+    }
+
+    .blog {
+      max-width: 1100px;
+      margin: 50px auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      padding: 0 20px;
+    }
+
+    .contenido {
+      flex: 3;
+    }
+
+    .entrada {
+      margin-bottom: 50px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 30px;
+    }
+
+    .entrada h3 {
+      font-size: 1.5em;
+      margin-bottom: 10px;
+    }
+
+    .entrada img {
+      width: 100%;
+      max-width: 600px;
+      border-radius: 5px;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .entrada p {
+      line-height: 1.6;
+    }
+
+    .info {
+      font-size: 0.9em;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .btn-leer {
+      display: inline-block;
+      background-color: #80b918;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .sidebar {
+      flex: 1;
+    }
+
+    .sidebar h4 {
+      border-bottom: 2px solid #004a7c;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar ul li {
+      margin-bottom: 10px;
+    }
+
+    .sidebar ul li a {
+      text-decoration: none;
+      color: #007bff;
+    }
+
+    footer {
+      background-color: #f9f9f9;
+      border-top: 1px solid #ccc;
+      padding: 40px 0;
+      text-align: center;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+
+    footer div {
+      max-width: 250px;
+      margin: 10px;
+    }
+
+    footer h4 {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      color: #000;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    footer p {
+      font-size: 0.9em;
+      color: #666;
+    }
+    .copy{
+      text-align: center;
+    }
